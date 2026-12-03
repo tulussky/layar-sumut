@@ -1,0 +1,492 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6671192,
+          3.5846771
+        ]
+      },
+      "properties": {
+        "id": "cambridgemap",
+        "name": "Cambridge City Square XXI",
+        "chain": "XXI",
+        "region": "Kota Medan",
+        "province": "Sumatera Utara",
+        "address": "Cambridge City Square, Lantai 2, Jl. S. Parman No. 217, Medan",
+        "latitude": 3.5846771,
+        "longitude": 98.6671192,
+        "source_url": "https://jadwalnonton.com/bioskop/di-medan/cambridge-city-square-xxi-medan.html",
+        "coordinate_method": "Google Maps pada direktori JadwalNonton",
+        "checked_on": "2026-11-19",
+        "source_level": "Direktori pendukung",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung.",
+        "support_url": "https://m.21cineplex.com/gui.promotions_details.php?promotions_id=WA2026011515398359540845729595&source="
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.680983,
+          3.591312
+        ]
+      },
+      "properties": {
+        "id": "centrepoint",
+        "name": "Centre Point XXI",
+        "chain": "XXI",
+        "region": "Kota Medan",
+        "province": "Sumatera Utara",
+        "address": "Centre Point Mall, Lantai 3A, Jl. Jawa No. 8, Medan Timur",
+        "latitude": 3.591312,
+        "longitude": 98.680983,
+        "source_url": "https://m.21cineplex.com/gui.schedule.php?cinema_id=MDNCEPO&find_by=1",
+        "coordinate_method": "Koordinat tautan lokasi m.tix",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6754999,
+          3.594446
+        ]
+      },
+      "properties": {
+        "id": "delipark",
+        "name": "Delipark XXI",
+        "chain": "XXI",
+        "region": "Kota Medan",
+        "province": "Sumatera Utara",
+        "address": "Delipark Mall, Lantai 5, Jl. Guru Patimpus Blok OPQ No. 1, Medan Barat",
+        "latitude": 3.594446,
+        "longitude": 98.6754999,
+        "source_url": "https://www.cinema21.co.id/locations/deli-park-xxi-medan",
+        "coordinate_method": "Pin Google Maps pada situs Cinema XXI",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6658076,
+          3.5706591
+        ]
+      },
+      "properties": {
+        "id": "hermes",
+        "name": "Hermes XXI",
+        "chain": "XXI",
+        "region": "Kota Medan",
+        "province": "Sumatera Utara",
+        "address": "Hermes Place Polonia, Jl. Wolter Monginsidi No. 45, Medan",
+        "latitude": 3.5706591,
+        "longitude": 98.6658076,
+        "source_url": "https://www.cinema21.co.id/id/locations/hermes-xxi-medan",
+        "coordinate_method": "Pin Google Maps pada situs Cinema XXI",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.6265052,
+          3.591052
+        ]
+      },
+      "properties": {
+        "id": "manhattan",
+        "name": "Manhattan XXI",
+        "chain": "XXI",
+        "region": "Kota Medan",
+        "province": "Sumatera Utara",
+        "address": "Manhattan Times Square, Jl. Gatot Subroto No. 217, Medan",
+        "latitude": 3.591052,
+        "longitude": 98.6265052,
+        "source_url": "https://www.cinema21.co.id/locations/manhattan-xxi-medan",
+        "coordinate_method": "Pin Google Maps pada situs Cinema XXI",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.644315,
+          3.599362
+        ]
+      },
+      "properties": {
+        "id": "millennium",
+        "name": "Millennium XXI",
+        "chain": "XXI",
+        "region": "Kota Medan",
+        "province": "Sumatera Utara",
+        "address": "Millennium ITC Center, Jl. Kapten Muslim No. 111, Medan Helvetia",
+        "latitude": 3.599362,
+        "longitude": 98.644315,
+        "source_url": "https://m.21cineplex.com/gui.schedule.php?cinema_id=MDNMILL&find_by=1",
+        "coordinate_method": "Koordinat tautan lokasi m.tix",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.626032,
+          3.575519
+        ]
+      },
+      "properties": {
+        "id": "ringroad",
+        "name": "Ringroad Citywalks XXI",
+        "chain": "XXI",
+        "region": "Kota Medan",
+        "province": "Sumatera Utara",
+        "address": "Jl. Gagak Hitam No. 28, Medan Sunggal",
+        "latitude": 3.575519,
+        "longitude": 98.626032,
+        "source_url": "https://m.21cineplex.com/gui.schedule.php?cinema_id=MDNRICI&find_by=1",
+        "coordinate_method": "Koordinat tautan lokasi m.tix",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.651782,
+          3.680076
+        ]
+      },
+      "properties": {
+        "id": "suzuyamarelan",
+        "name": "Suzuya Plaza XXI",
+        "chain": "XXI",
+        "region": "Kota Medan",
+        "province": "Sumatera Utara",
+        "address": "Suzuya Marelan Plaza, Jl. Marelan Raya No. 207, Medan Marelan",
+        "latitude": 3.680076,
+        "longitude": 98.651782,
+        "source_url": "https://m.21cineplex.com/gui.schedule.php?cinema_id=MDNSUZU&find_by=1",
+        "coordinate_method": "Koordinat tautan lokasi m.tix",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung.",
+        "aliases": [
+          "Suzuya Marelan XXI",
+          "Suzuya Plaza Marelan XXI"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.7965171,
+          3.5271663
+        ]
+      },
+      "properties": {
+        "id": "morawa",
+        "name": "Suzuya Tanjung Morawa XXI",
+        "chain": "XXI",
+        "region": "Kabupaten Deli Serdang",
+        "province": "Sumatera Utara",
+        "address": "Suzuya Tanjung Morawa, Jl. Medan–Lubuk Pakam KM 17, Tanjung Morawa",
+        "latitude": 3.5271663,
+        "longitude": 98.7965171,
+        "source_url": "https://www.cinema21.co.id/id/locations/suzuya-tanjung-morawa-xxi",
+        "coordinate_method": "Pin Google Maps pada situs Cinema XXI",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.6309661,
+          2.9799609
+        ]
+      },
+      "properties": {
+        "id": "kisaran",
+        "name": "Irian Kisaran XXI",
+        "chain": "XXI",
+        "region": "Kabupaten Asahan",
+        "province": "Sumatera Utara",
+        "address": "Irian Supermarket, Lantai 3, Jl. Imam Bonjol No. 149, Kisaran",
+        "latitude": 2.9799609,
+        "longitude": 99.6309661,
+        "source_url": "https://www.cinema21.co.id/locations/irian-kisaran-xxi",
+        "coordinate_method": "Pin Google Maps pada situs Cinema XXI",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.851704,
+          2.0821984
+        ]
+      },
+      "properties": {
+        "id": "rantauprapat",
+        "name": "Suzuya Rantau Prapat XXI",
+        "chain": "XXI",
+        "region": "Kabupaten Labuhanbatu",
+        "province": "Sumatera Utara",
+        "address": "Suzuya Rantau Prapat Mall, Lantai 3, Jl. Sisingamangaraja, Rantauprapat",
+        "latitude": 2.0821984,
+        "longitude": 99.851704,
+        "source_url": "https://www.cinema21.co.id/id/locations/suzuya-rantau-prapat-xxi",
+        "coordinate_method": "Pin Google Maps pada situs Cinema XXI",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.0729371,
+          2.9625555
+        ]
+      },
+      "properties": {
+        "id": "siantarxxi",
+        "name": "Suzuya Merdeka Mall Siantar XXI",
+        "chain": "XXI",
+        "region": "Kota Pematangsiantar",
+        "province": "Sumatera Utara",
+        "address": "Suzuya Merdeka Mall, Jl. Merdeka, Siantar Timur, Pematangsiantar",
+        "latitude": 2.9625555,
+        "longitude": 99.0729371,
+        "source_url": "https://m.21cineplex.com/gui.schedule.php?cinema_id=PMSSUMS&find_by=1",
+        "coordinate_method": "Koordinat tautan lokasi m.tix",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.673344,
+          3.586539
+        ]
+      },
+      "properties": {
+        "id": "cinepolislippo",
+        "name": "Cinépolis Lippo Plaza Medan",
+        "chain": "Cinépolis",
+        "region": "Kota Medan",
+        "province": "Sumatera Utara",
+        "address": "Lippo Plaza Medan, Lantai 2, Jl. Imam Bonjol No. 6, Medan",
+        "latitude": 3.586539,
+        "longitude": 98.673344,
+        "source_url": "https://www.cinepolis.co.id/cinema/lippo-plaza-medan/b87aedb2-f933-4d91-a6c0-3bcc7f4990b8/",
+        "coordinate_method": "Data terstruktur situs resmi Cinépolis",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.663555,
+          3.592565
+        ]
+      },
+      "properties": {
+        "id": "cinepolisfair",
+        "name": "Cinépolis Plaza Medan Fair",
+        "chain": "Cinépolis",
+        "region": "Kota Medan",
+        "province": "Sumatera Utara",
+        "address": "Plaza Medan Fair, Jl. Gatot Subroto No. 30, Medan Petisah",
+        "latitude": 3.592565,
+        "longitude": 98.663555,
+        "source_url": "https://www.cinepolis.co.id/cinema/plaza-medan-fair/2db57f5c-f77b-46af-b2a9-658080c9ce91/",
+        "coordinate_method": "Data terstruktur situs resmi Cinépolis",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.672152,
+          3.582305
+        ]
+      },
+      "properties": {
+        "id": "cinepolissun",
+        "name": "Cinépolis Sun Plaza",
+        "chain": "Cinépolis",
+        "region": "Kota Medan",
+        "province": "Sumatera Utara",
+        "address": "Sun Plaza, Lantai 4, Jl. K.H. Zainul Arifin No. 7, Medan",
+        "latitude": 3.582305,
+        "longitude": 98.672152,
+        "source_url": "https://www.cinepolis.co.id/cinema/sun-plaza/8ed5c62f-d8b6-47bd-a33a-0672805dfdf5/",
+        "coordinate_method": "Data terstruktur situs resmi Cinépolis",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung.",
+        "support_url": "https://www.cinepolis.co.id/promo/tetap-hemat-di-hari-jumat-yuk/27fa9a08-ff84-497c-a8fc-6b33d486bf25/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.4965394,
+          3.6077359
+        ]
+      },
+      "properties": {
+        "id": "cinepolisbinjai",
+        "name": "Cinépolis Binjai Supermall",
+        "chain": "Cinépolis",
+        "region": "Kota Binjai",
+        "province": "Sumatera Utara",
+        "address": "Binjai Supermall, Lantai UG, Jl. Soekarno-Hatta No. 14, Binjai Timur",
+        "latitude": 3.6077359,
+        "longitude": 98.4965394,
+        "source_url": "https://www.cinepolis.co.id/cinema/binjai-supermall/525e66bd-4934-4314-aa66-62c2cdf3541d/",
+        "coordinate_method": "Data terstruktur situs resmi Cinépolis",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung.",
+        "support_url": "https://www.cinepolis.co.id/promo/tetap-hemat-di-hari-jumat-yuk/27fa9a08-ff84-497c-a8fc-6b33d486bf25/",
+        "aliases": [
+          "Cinépolis Binjai Mall",
+          "Cinemaxx Binjai"
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          99.0811995,
+          2.9877596
+        ]
+      },
+      "properties": {
+        "id": "cinepolissiantar",
+        "name": "Cinépolis Siantar City Square",
+        "chain": "Cinépolis",
+        "region": "Kota Pematangsiantar",
+        "province": "Sumatera Utara",
+        "address": "Siantar City Square, Jl. Raya Medan No. 88, Siantar Utara, Pematangsiantar",
+        "latitude": 2.9877596,
+        "longitude": 99.0811995,
+        "source_url": "https://www.cinepolis.co.id/cinema/siantar-city-square/bf6d9964-9ae0-4f70-8c54-aa3e73a5382f/",
+        "coordinate_method": "Data terstruktur situs resmi Cinépolis",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.625684,
+          3.566832
+        ]
+      },
+      "properties": {
+        "id": "cgv",
+        "name": "CGV Focal Point",
+        "chain": "CGV",
+        "region": "Kota Medan",
+        "province": "Sumatera Utara",
+        "address": "Focal Point Mall, Lantai 3, Jl. Ring Road Setiabudi, Medan",
+        "latitude": 3.566832,
+        "longitude": 98.625684,
+        "source_url": "https://www.cgv.id/en/schedule/cinema/024",
+        "coordinate_method": "Data lokasi situs resmi CGV",
+        "checked_on": "2026-11-19",
+        "source_level": "Situs operator",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.8203639,
+          1.6879472
+        ]
+      },
+      "properties": {
+        "id": "platinumpandan",
+        "name": "Platinum Cineplex Pandan",
+        "chain": "Platinum Cineplex",
+        "region": "Kabupaten Tapanuli Tengah",
+        "province": "Sumatera Utara",
+        "address": "Jl. Sutan Singengu Paruhuman, Sibuluan Indah, Pandan",
+        "latitude": 1.6879472,
+        "longitude": 98.8203639,
+        "source_url": "https://jadwalnonton.com/bioskop/di-tapanuli/platinum-cineplex-pandan-tapanuli-tengah-tapanuli.html",
+        "coordinate_method": "Google Maps pada direktori JadwalNonton",
+        "checked_on": "2026-11-19",
+        "source_level": "Direktori pendukung",
+        "note": "Titik referensi lokasi gedung/bioskop; bukan posisi auditorium di dalam gedung.",
+        "support_url": "https://www.teater.co/jadwal-bioskop/platinum-cineplex-pandan-tapanuli-tengah"
+      }
+    }
+  ]
+}

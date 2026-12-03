@@ -1,0 +1,20 @@
+﻿jarak_batas_m,nama,wilayah,hasil_overlay,cocok,di_provinsi,geojson_cocok,csv_cocok,lengkap,jaringan,lintang,bujur,sumber
+3736.2,Cambridge City Square XXI,Kota Medan,Kota Medan,True,True,True,True,12,XXI,3.5846771,98.6671192,Direktori pendukung
+3099.5,Centre Point XXI,Kota Medan,Kota Medan,True,True,True,True,12,XXI,3.591312,98.680983,Situs operator
+3418.8,Delipark XXI,Kota Medan,Kota Medan,True,True,True,True,12,XXI,3.594446,98.6754999,Situs operator
+5133.6,Hermes XXI,Kota Medan,Kota Medan,True,True,True,True,12,XXI,3.5706591,98.6658076,Situs operator
+1885.7,Manhattan XXI,Kota Medan,Kota Medan,True,True,True,True,12,XXI,3.591052,98.6265052,Situs operator
+1769.2,Millennium XXI,Kota Medan,Kota Medan,True,True,True,True,12,XXI,3.599362,98.644315,Situs operator
+1779.9,Ringroad Citywalks XXI,Kota Medan,Kota Medan,True,True,True,True,12,XXI,3.575519,98.626032,Situs operator
+211.5,Suzuya Plaza XXI,Kota Medan,Kota Medan,True,True,True,True,12,XXI,3.680076,98.651782,Situs operator
+5686.0,Suzuya Tanjung Morawa XXI,Kabupaten Deli Serdang,Kabupaten Deli Serdang,True,True,True,True,12,XXI,3.5271663,98.7965171,Situs operator
+7949.9,Irian Kisaran XXI,Kabupaten Asahan,Kabupaten Asahan,True,True,True,True,12,XXI,2.9799609,99.6309661,Situs operator
+7050.4,Suzuya Rantau Prapat XXI,Kabupaten Labuhanbatu,Kabupaten Labuhanbatu,True,True,True,True,12,XXI,2.0821984,99.851704,Situs operator
+1114.4,Suzuya Merdeka Mall Siantar XXI,Kota Pematangsiantar,Kota Pematangsiantar,True,True,True,True,12,XXI,2.9625555,99.0729371,Situs operator
+3914.6,Cinépolis Lippo Plaza Medan,Kota Medan,Kota Medan,True,True,True,True,12,Cinépolis,3.586539,98.673344,Situs operator
+2778.9,Cinépolis Plaza Medan Fair,Kota Medan,Kota Medan,True,True,True,True,12,Cinépolis,3.592565,98.663555,Situs operator
+4232.2,Cinépolis Sun Plaza,Kota Medan,Kota Medan,True,True,True,True,12,Cinépolis,3.582305,98.672152,Situs operator
+2723.9,Cinépolis Binjai Supermall,Kota Binjai,Kota Binjai,True,True,True,True,12,Cinépolis,3.6077359,98.4965394,Situs operator
+1000.5,Cinépolis Siantar City Square,Kota Pematangsiantar,Kota Pematangsiantar,True,True,True,True,12,Cinépolis,2.9877596,99.0811995,Situs operator
+1579.3,CGV Focal Point,Kota Medan,Kota Medan,True,True,True,True,12,CGV,3.566832,98.625684,Situs operator
+518.6,Platinum Cineplex Pandan,Kabupaten Tapanuli Tengah,Kabupaten Tapanuli Tengah,True,True,True,True,12,Platinum Cineplex,1.6879472,98.8203639,Direktori pendukung
