@@ -1,6 +1,8 @@
 # Layar Sumut — Peta Bioskop Sumatera Utara
 
-Proyek WebGIS ringan: 19 cabang, 4 jaringan, 7 kabupaten/kota.
+[Proyek 2 · Evaluasi Kualitas Data & Hasil Analisis](https://tulussky.github.io/layar-sumut/proyek-2/) menganalisis data, filter, dan kesimpulan Proyek 1 menurut Materi 13–14. Hasil audit cabang, matriks wilayah, dan lab residual tersedia di halaman evaluasi.
+
+[Proyek 1 · Peta Layar Sumut](https://tulussky.github.io/layar-sumut/). Proyek WebGIS ringan: 19 cabang, 4 jaringan, 7 kabupaten/kota.
 
 ## Cara membuka
 
